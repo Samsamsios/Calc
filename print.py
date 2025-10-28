@@ -1,0 +1,1 @@
+import random; print(''.join(random.choice('абвгдеёжзийклмнопрстуфхцчшщъыьэюя ') for _ in range(50)))
